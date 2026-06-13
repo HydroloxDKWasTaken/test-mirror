@@ -1,0 +1,10 @@
+name: hello-world
+
+on:
+  push:
+jobs:
+  hello-world:
+    runs-on: debian
+    steps:
+      - name: Hello there!
+        run: echo "Hello!"
